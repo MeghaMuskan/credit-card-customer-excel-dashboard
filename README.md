@@ -30,3 +30,8 @@ An interactive 3-dashboard Excel workbook built to analyze card portfolio trends
 
 ## How to Use
 Download `Credit_Card_Customer_Dashboard.xlsx` and open it in Microsoft Excel or WPS Spreadsheets. Use the slicers on the left side of each dashboard tab to filter all four charts simultaneously.
+
+## Author
+**Megha Muskan**
+- GitHub: [@MeghaMuskan](https://github.com/MeghaMuskan)
+- LinkedIn: [https://www.linkedin.com/in/megha-muskan-a827552a6/]
