@@ -34,4 +34,4 @@ Download `Credit_Card_Customer_Dashboard.xlsx` and open it in Microsoft Excel or
 ## Author
 **Megha Muskan**
 - GitHub: [@MeghaMuskan](https://github.com/MeghaMuskan)
-- LinkedIn: (https://www.linkedin.com/in/megha-muskan-a827552a6/)
+- LinkedIn: [Megha Muskan](https://www.linkedin.com/in/megha-muskan-a827552a6/)
