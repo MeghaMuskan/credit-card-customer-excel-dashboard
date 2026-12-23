@@ -13,7 +13,9 @@ An interactive 3-dashboard Excel workbook built to analyze card portfolio trends
 
 ## Screenshots
 ![Card Portfolio Dashboard](screenshots/card_portfolio.png)
+
 ![Customer Profile Dashboard](screenshots/customer_profile.png)
+
 ![Combined Insights Dashboard](screenshots/combined_insights.png)
 
 ## Workbook Structure
